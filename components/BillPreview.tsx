@@ -505,9 +505,8 @@ const BillPreview: React.FC<BillPreviewProps> = ({ data, isPdf = false }) => {
               <h3 className="font-bold uppercase tracking-widest text-sm">Cancellation Policy</h3>
             </div>
             <div className="bg-white border-l-8 border-black p-6 border-y border-r border-[#E0E0E0] rounded-r-xl shadow-sm space-y-2">
-              <p className="text-black font-bold text-[12px]">• Cancellations made 7 days or more before arrival are eligible for a full refund.</p>
-              <p className="text-black font-bold text-[12px]">• Cancellations made 5–6 days before arrival are eligible for a 50% refund.</p>
-              <p className="text-black font-bold text-[12px]">• Cancellations made less than 5 days before arrival are non-refundable.</p>
+              <p className="text-black font-bold text-[12px]">1. Cancellations made 10 days or more before the check-in date are eligible for a 50% refund of the booking amount.</p>
+              <p className="text-black font-bold text-[12px]">2. Cancellations made less than 10 days before the check-in date are non-refundable.</p>
             </div>
           </section>
         </div>
